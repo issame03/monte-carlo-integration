@@ -6,13 +6,13 @@ Numerical comparison of integration methods in $\mathbb{R}^d$, with a focus on v
 
 ## Overview
 
-Classical quadrature methods (Riemann sums, `nquad`) suffer from the **curse of dimensionality**: achieving precision $\varepsilon$ requires $O(\varepsilon^{-d})$ function evaluations, making them computationally infeasible for $d \geq 5$.
+Classical quadrature methods (Riemann sums, `nquad`) suffer from the **curse of dimensionality**. Achieving precision $\varepsilon$ requires $O(\varepsilon^{-d})$ function evaluations, making them computationally infeasible for $d \geq 5$.
 
 This project implements and compares several approaches to compute
 
 $$I(f) = \int_{[0,1]^d} f(x)\, dx$$
 
-and demonstrates that Monte Carlo methods break this curse, achieving $O(\varepsilon^{-2})$ cost independent of $d$.
+and demonstrates that Monte Carlo methods break this curse achieving $O(\varepsilon^{-2})$ cost independent of $d$.
 
 ---
 
@@ -26,7 +26,7 @@ $$|S_n - I(f)| \leq \frac{K\sqrt{d}}{n} \xrightarrow{n \to \infty} 0$$
 
 Reaching precision $\varepsilon$ requires $n^d = O(\varepsilon^{-d})$ evaluations — exponential in $d$.
 
-**Benchmark on $f_1(x) = \left(1 + \frac{1}{d}\sum x_i^4 + \left(\frac{1}{d}\sum x_i\right)^4\right)^{-1}$, with $n = 100$:**
+**Benchmark on $f_1(x) = \left(1 + \frac{1}{d}\sum x_i^4 + \left(\frac{1}{d}\sum x_i\right)^4\right)^{-1}$ with $n = 100$:**
 
 | $d$ | Result | Time |
 |-----|--------|------|
